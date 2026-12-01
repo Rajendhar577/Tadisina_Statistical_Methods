@@ -25,13 +25,13 @@ As a part of the course, I used generative AI tools as learning aids to deepen m
 
 **Projects Completed in This Course**
 
-Project 1: Exploratory Data Analysis
-Project 2: Data and Sampling Distributions
-Project 3: Statistical Experiments and Significance Testing
-Project 4: Regression and Prediction
-Project 5: Classification
-Project 6: Statistical Machine Learning
-Project 7: Unsupervised Learning
+Project 1: Exploratory Data Analysis<br>
+Project 2: Data and Sampling Distributions<br>
+Project 3: Statistical Experiments and Significance Testing<br>
+Project 4: Regression and Prediction<br>
+Project 5: Classification<br>
+Project 6: Statistical Machine Learning<br>
+Project 7: Unsupervised Learning<br>
 
 **Link to the Project Notebooks**
 
